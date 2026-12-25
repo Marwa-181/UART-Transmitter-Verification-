@@ -1,0 +1,25 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /Uart_TX_TB/DUT
+=== Design Unit: work.uart_tx
+=================================================================================
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      3         3         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /Uart_TX_TB/DUT --
+
+  File uart_tx.v
+-----------Focused Expression View (Bimodal)------------
+Line       40 Item    1  (even_parity? ^data_in: ~^data_in)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+
+
+Total Coverage By Instance (filtered view): 100.00%
+

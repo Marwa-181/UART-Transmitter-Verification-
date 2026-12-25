@@ -1,0 +1,174 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /Uart_TX_TB/DUT
+=== Design Unit: work.uart_tx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        16         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Uart_TX_TB/DUT
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File uart_tx.v
+------------------------------------IF Branch------------------------------------
+    25                                     76222     Count coming in to IF
+    25              1                          2     
+    32              1                      76220     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    33                                     76220     Count coming in to CASE
+    34              1                      12000     
+    46              1                       6000     
+    51              1                      48000     
+    63              1                       4218     
+    68              1                       6000     
+                                               2     All False Count
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    37                                     12000     Count coming in to IF
+    37              1                       6000     
+                                            6000     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    40                                      6000     Count coming in to IF
+    40              1                       2097     
+    40              2                       3903     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                     48000     Count coming in to IF
+    55              1                       6000     
+                                           42000     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    56                                      6000     Count coming in to IF
+    56              1                       4218     
+    58              1                       1782     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+
+=================================================================================
+=== Instance: /Uart_TX_TB
+=== Design Unit: work.Uart_TX_TB
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        23         8        15    34.78%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Uart_TX_TB
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File UART_TX_TB.sv
+------------------------------------IF Branch------------------------------------
+    72                                      6000     Count coming in to IF
+    72              1                       2097     
+    82              1                       2121     
+    92              1                       1782     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    124                                     6000     Count coming in to IF
+    124             1                       4218     
+                                            1782     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    142                                     6000     Count coming in to IF
+    142             1                       6000     
+    192             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    144                                     6000     Count coming in to IF
+    144             1                       6000     
+    150             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    154                                  ***0***     Count coming in to IF
+    154             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    162                                  ***0***     Count coming in to IF
+    162             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    169                                  ***0***     Count coming in to IF
+    169             1                    ***0***     
+    182             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    171                                  ***0***     Count coming in to IF
+    171             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    176                                  ***0***     Count coming in to IF
+    176             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    184                                  ***0***     Count coming in to IF
+    184             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    217                                        1     Count coming in to IF
+    217             1                          1     
+    221             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+
+=================================================================================
+=== Instance: /Uart_classes
+=== Design Unit: work.Uart_classes
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         3         1    75.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Uart_classes
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Uart_classes.sv
+------------------------------------CASE Branch------------------------------------
+    41                                      6000     Count coming in to CASE
+    42              1                       2121     
+    43              1                       2097     
+    44              1                       1782     
+                                         ***0***     All False Count
+Branch totals: 3 hits of 4 branches = 75.00%
+
+
+
+
+Total Coverage By Instance (filtered view): 62.79%
+

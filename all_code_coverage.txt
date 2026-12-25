@@ -1,0 +1,591 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /Uart_TX_TB/DUT
+=== Design Unit: work.uart_tx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        16         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Uart_TX_TB/DUT
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File uart_tx.v
+------------------------------------IF Branch------------------------------------
+    25                                     76222     Count coming in to IF
+    25              1                          2     
+    32              1                      76220     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    33                                     76220     Count coming in to CASE
+    34              1                      12000     
+    46              1                       6000     
+    51              1                      48000     
+    63              1                       4218     
+    68              1                       6000     
+                                               2     All False Count
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    37                                     12000     Count coming in to IF
+    37              1                       6000     
+                                            6000     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    40                                      6000     Count coming in to IF
+    40              1                       2097     
+    40              2                       3903     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                     48000     Count coming in to IF
+    55              1                       6000     
+                                           42000     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    56                                      6000     Count coming in to IF
+    56              1                       4218     
+    58              1                       1782     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Uart_TX_TB/DUT --
+
+  File uart_tx.v
+----------------Focused Condition View-------------------
+Line       55 Item    1  (bit_cnt == 7)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      3         3         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /Uart_TX_TB/DUT --
+
+  File uart_tx.v
+-----------Focused Expression View (Bimodal)------------
+Line       40 Item    1  (even_parity? ^data_in: ~^data_in)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                  9         6         3    66.66%
+
+================================FSM Details================================
+
+FSM Coverage for instance /Uart_TX_TB/DUT --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  34                IDLE                   0
+  46               START                   1
+  51                DATA                   2
+  68                STOP                   4
+  63              PARITY                   3
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                6002          
+                   START                6000          
+                    DATA                6000          
+                    STOP                6000          
+                  PARITY                4218          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  42                   0                6000          IDLE -> START                 
+  48                   1                6000          START -> DATA                 
+  59                   3                1782          DATA -> STOP                  
+  57                   4                4218          DATA -> PARITY                
+  70                   6                6000          STOP -> IDLE                  
+  65                   7                4218          PARITY -> STOP                
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  26                   2          START -> IDLE       
+  26                   5          DATA -> IDLE        
+  26                   8          PARITY -> IDLE      
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions              9         6         3    66.66%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      25        25         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Uart_TX_TB/DUT --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File uart_tx.v
+    24              1                      76222     
+    26              1                          2     
+    27              1                          2     
+    28              1                          2     
+    29              1                          2     
+    30              1                          2     
+    31              1                          2     
+    35              1                      12000     
+    36              1                      12000     
+    38              1                       6000     
+    39              1                       6000     
+    40              1                       6000     
+    41              1                       6000     
+    42              1                       6000     
+    47              1                       6000     
+    48              1                       6000     
+    52              1                      48000     
+    53              1                      48000     
+    54              1                      48000     
+    57              1                       4218     
+    59              1                       1782     
+    64              1                       4218     
+    65              1                       4218     
+    69              1                       6000     
+    70              1                       6000     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         36        36         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Uart_TX_TB/DUT --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =         18 
+Toggled Node Count   =         18 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (36 of 36 bins)
+
+=================================================================================
+=== Instance: /Uart_TX_TB
+=== Design Unit: work.Uart_TX_TB
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        23         8        15    34.78%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Uart_TX_TB
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File UART_TX_TB.sv
+------------------------------------IF Branch------------------------------------
+    72                                      6000     Count coming in to IF
+    72              1                       2097     
+    82              1                       2121     
+    92              1                       1782     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    124                                     6000     Count coming in to IF
+    124             1                       4218     
+                                            1782     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    142                                     6000     Count coming in to IF
+    142             1                       6000     
+    192             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    144                                     6000     Count coming in to IF
+    144             1                       6000     
+    150             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    154                                  ***0***     Count coming in to IF
+    154             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    162                                  ***0***     Count coming in to IF
+    162             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    169                                  ***0***     Count coming in to IF
+    169             1                    ***0***     
+    182             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    171                                  ***0***     Count coming in to IF
+    171             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    176                                  ***0***     Count coming in to IF
+    176             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    184                                  ***0***     Count coming in to IF
+    184             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    217                                        1     Count coming in to IF
+    217             1                          1     
+    221             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      12         3         9    25.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Uart_TX_TB --
+
+  File UART_TX_TB.sv
+----------------Focused Condition View-------------------
+Line       72 Item    1  (stim.parity_en && stim.even_parity)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       82 Item    1  (stim.parity_en && ~stim.even_parity)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+    stim.parity_en         Y
+  stim.even_parity         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  stim.parity_en_0      -                             
+  Row   2:          1  stim.parity_en_1      ~stim.even_parity             
+  Row   3:          1  stim.even_parity_0    stim.parity_en                
+  Row   4:    ***0***  stim.even_parity_1    stim.parity_en                
+
+----------------Focused Condition View-------------------
+Line       142 Item    1  (size(expected_q) == size(actual_q))
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                            Input Term   Covered  Reason for no coverage   Hint
+                           -----------  --------  -----------------------  --------------
+  (size(expected_q) == size(actual_q))         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                              Non-masking condition(s)      
+ ---------  ---------  --------------------                    -------------------------     
+  Row   1:    ***0***  (size(expected_q) == size(actual_q))_0  -                             
+  Row   2:          1  (size(expected_q) == size(actual_q))_1  -                             
+
+----------------Focused Condition View-------------------
+Line       144 Item    1  (actual_q == expected_q)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                Input Term   Covered  Reason for no coverage   Hint
+               -----------  --------  -----------------------  --------------
+  (actual_q == expected_q)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                  Non-masking condition(s)      
+ ---------  ---------  --------------------        -------------------------     
+  Row   1:    ***0***  (actual_q == expected_q)_0  -                             
+  Row   2:          1  (actual_q == expected_q)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       154 Item    1  (actual_q[0] != expected_q[0])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[0] != expected_q[0])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[0] != expected_q[0])_0  -                             
+  Row   2:    ***0***  (actual_q[0] != expected_q[0])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       162 Item    1  (actual_q[i] != expected_q[i])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[i] != expected_q[i])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[i] != expected_q[i])_0  -                             
+  Row   2:    ***0***  (actual_q[i] != expected_q[i])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       171 Item    1  (actual_q[9] != expected_q[9])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[9] != expected_q[9])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[9] != expected_q[9])_0  -                             
+  Row   2:    ***0***  (actual_q[9] != expected_q[9])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       176 Item    1  (actual_q[10] != expected_q[10])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                        Input Term   Covered  Reason for no coverage   Hint
+                       -----------  --------  -----------------------  --------------
+  (actual_q[10] != expected_q[10])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                          Non-masking condition(s)      
+ ---------  ---------  --------------------                -------------------------     
+  Row   1:    ***0***  (actual_q[10] != expected_q[10])_0  -                             
+  Row   2:    ***0***  (actual_q[10] != expected_q[10])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       184 Item    1  (actual_q[9] != expected_q[9])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[9] != expected_q[9])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[9] != expected_q[9])_0  -                             
+  Row   2:    ***0***  (actual_q[9] != expected_q[9])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       217 Item    1  (failed_tests == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+           Input Term   Covered  Reason for no coverage   Hint
+          -----------  --------  -----------------------  --------------
+  (failed_tests == 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target             Non-masking condition(s)      
+ ---------  ---------  --------------------   -------------------------     
+  Row   1:    ***0***  (failed_tests == 0)_0  -                             
+  Row   2:          1  (failed_tests == 0)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      88        71        17    80.68%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Uart_TX_TB --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File UART_TX_TB.sv
+    32              1                          1     
+    33              1                          1     
+    33              2                     152460     
+    34              1                     152459     
+    43              1                          1     
+    44              1                          1     
+    46              1                          1     
+    47              1                          1     
+    48              1                          1     
+    49              1                          1     
+    50              1                          1     
+    51              1                          1     
+    53              1                          1     
+    54              1                          1     
+    59              1                       6000     
+    60              1                       6000     
+    67              1                       6000     
+    74              1                       2097     
+    75              1                       2097     
+    75              2                      16776     
+    77              1                      16776     
+    79              1                       2097     
+    80              1                       2097     
+    84              1                       2121     
+    85              1                       2121     
+    85              2                      16968     
+    87              1                      16968     
+    89              1                       2121     
+    90              1                       2121     
+    94              1                       1782     
+    95              1                       1782     
+    95              2                      14256     
+    97              1                      14256     
+    99              1                       1782     
+    106             1                       6000     
+    107             1                       6000     
+    108             1                       6000     
+    109             1                       6000     
+    110             1                       6000     
+    112             1                       6000     
+    113             1                       6000     
+    115             1                       6000     
+    116             1                       6000     
+    118             1                      48000     
+    120             1                      48000     
+    121             1                      48000     
+    126             1                       4218     
+    127             1                       4218     
+    130             1                       6000     
+    131             1                       6000     
+    136             1                      64218     
+    146             1                       6000     
+    147             1                       6000     
+    148             1                       6000     
+    152             1                    ***0***     
+    153             1                    ***0***     
+    156             1                    ***0***     
+    157             1                    ***0***     
+    160             1                    ***0***     
+    160             2                    ***0***     
+    164             1                    ***0***     
+    165             1                    ***0***     
+    173             1                    ***0***     
+    174             1                    ***0***     
+    178             1                    ***0***     
+    179             1                    ***0***     
+    186             1                    ***0***     
+    187             1                    ***0***     
+    194             1                    ***0***     
+    195             1                    ***0***     
+    201             1                          1     
+    202             1                          1     
+    203             1                          1     
+    204             1                       6000     
+    206             1                       6000     
+    207             1                       6000     
+    208             1                       6000     
+    209             1                       6000     
+    210             1                       6000     
+    212             1                          1     
+    213             1                          1     
+    214             1                          1     
+    215             1                          1     
+    219             1                          1     
+    223             1                    ***0***     
+    226             1                          1     
+    228             1                          1     
+    229             1                          1     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        158        55       103    34.81%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Uart_TX_TB --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                failed_tests[0-31]           0           0        0.00 
+                                  passed_tests[12]           0           1       50.00 
+                               passed_tests[13-31]           0           0        0.00 
+
+Total Node Count     =         79 
+Toggled Node Count   =         27 
+Untoggled Node Count =         52 
+
+Toggle Coverage      =      34.81% (55 of 158 bins)
+
+=================================================================================
+=== Instance: /Uart_classes
+=== Design Unit: work.Uart_classes
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         3         1    75.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Uart_classes
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Uart_classes.sv
+------------------------------------CASE Branch------------------------------------
+    41                                      6000     Count coming in to CASE
+    42              1                       2121     
+    43              1                       2097     
+    44              1                       1782     
+                                         ***0***     All False Count
+Branch totals: 3 hits of 4 branches = 75.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      12        12         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Uart_classes --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Uart_classes.sv
+    35              1                       6000     
+    36              1                       6000     
+    42              1                       2121     
+    42              2                       2121     
+    43              1                       2097     
+    43              2                       2097     
+    44              1                       1782     
+    44              2                       1782     
+    46              1                       6000     
+    47              1                       6000     
+    117             1                          1     
+    118             1                          1     
+
+
+Total Coverage By Instance (filtered view): 70.50%
+

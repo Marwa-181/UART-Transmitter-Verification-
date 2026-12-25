@@ -1,0 +1,165 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /Uart_TX_TB/DUT
+=== Design Unit: work.uart_tx
+=================================================================================
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Uart_TX_TB/DUT --
+
+  File uart_tx.v
+----------------Focused Condition View-------------------
+Line       55 Item    1  (bit_cnt == 7)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+=================================================================================
+=== Instance: /Uart_TX_TB
+=== Design Unit: work.Uart_TX_TB
+=================================================================================
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      12         3         9    25.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Uart_TX_TB --
+
+  File UART_TX_TB.sv
+----------------Focused Condition View-------------------
+Line       72 Item    1  (stim.parity_en && stim.even_parity)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       82 Item    1  (stim.parity_en && ~stim.even_parity)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+    stim.parity_en         Y
+  stim.even_parity         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  stim.parity_en_0      -                             
+  Row   2:          1  stim.parity_en_1      ~stim.even_parity             
+  Row   3:          1  stim.even_parity_0    stim.parity_en                
+  Row   4:    ***0***  stim.even_parity_1    stim.parity_en                
+
+----------------Focused Condition View-------------------
+Line       142 Item    1  (size(expected_q) == size(actual_q))
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                            Input Term   Covered  Reason for no coverage   Hint
+                           -----------  --------  -----------------------  --------------
+  (size(expected_q) == size(actual_q))         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                              Non-masking condition(s)      
+ ---------  ---------  --------------------                    -------------------------     
+  Row   1:    ***0***  (size(expected_q) == size(actual_q))_0  -                             
+  Row   2:          1  (size(expected_q) == size(actual_q))_1  -                             
+
+----------------Focused Condition View-------------------
+Line       144 Item    1  (actual_q == expected_q)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                Input Term   Covered  Reason for no coverage   Hint
+               -----------  --------  -----------------------  --------------
+  (actual_q == expected_q)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                  Non-masking condition(s)      
+ ---------  ---------  --------------------        -------------------------     
+  Row   1:    ***0***  (actual_q == expected_q)_0  -                             
+  Row   2:          1  (actual_q == expected_q)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       154 Item    1  (actual_q[0] != expected_q[0])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[0] != expected_q[0])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[0] != expected_q[0])_0  -                             
+  Row   2:    ***0***  (actual_q[0] != expected_q[0])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       162 Item    1  (actual_q[i] != expected_q[i])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[i] != expected_q[i])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[i] != expected_q[i])_0  -                             
+  Row   2:    ***0***  (actual_q[i] != expected_q[i])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       171 Item    1  (actual_q[9] != expected_q[9])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[9] != expected_q[9])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[9] != expected_q[9])_0  -                             
+  Row   2:    ***0***  (actual_q[9] != expected_q[9])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       176 Item    1  (actual_q[10] != expected_q[10])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                        Input Term   Covered  Reason for no coverage   Hint
+                       -----------  --------  -----------------------  --------------
+  (actual_q[10] != expected_q[10])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                          Non-masking condition(s)      
+ ---------  ---------  --------------------                -------------------------     
+  Row   1:    ***0***  (actual_q[10] != expected_q[10])_0  -                             
+  Row   2:    ***0***  (actual_q[10] != expected_q[10])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       184 Item    1  (actual_q[9] != expected_q[9])
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (actual_q[9] != expected_q[9])         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (actual_q[9] != expected_q[9])_0  -                             
+  Row   2:    ***0***  (actual_q[9] != expected_q[9])_1  -                             
+
+----------------Focused Condition View-------------------
+Line       217 Item    1  (failed_tests == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+           Input Term   Covered  Reason for no coverage   Hint
+          -----------  --------  -----------------------  --------------
+  (failed_tests == 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target             Non-masking condition(s)      
+ ---------  ---------  --------------------   -------------------------     
+  Row   1:    ***0***  (failed_tests == 0)_0  -                             
+  Row   2:          1  (failed_tests == 0)_1  -                             
+
+
+
+
+Total Coverage By Instance (filtered view): 30.76%
+

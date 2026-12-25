@@ -1,0 +1,52 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /Uart_TX_TB/DUT
+=== Design Unit: work.uart_tx
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         36        36         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Uart_TX_TB/DUT --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =         18 
+Toggled Node Count   =         18 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (36 of 36 bins)
+
+=================================================================================
+=== Instance: /Uart_TX_TB
+=== Design Unit: work.Uart_TX_TB
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        158        55       103    34.81%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Uart_TX_TB --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                failed_tests[0-31]           0           0        0.00 
+                                  passed_tests[12]           0           1       50.00 
+                               passed_tests[13-31]           0           0        0.00 
+
+Total Node Count     =         79 
+Toggled Node Count   =         27 
+Untoggled Node Count =         52 
+
+Toggle Coverage      =      34.81% (55 of 158 bins)
+
+
+Total Coverage By Instance (filtered view): 46.90%
+
